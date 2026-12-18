@@ -13,7 +13,19 @@ To write a **NumPy** program that sorts the elements in each column of a given 2
 
 ## 🧾 Program
 Add code here
+```python
+
+import numpy as np 
+a=np.array(eval(input())) 
+print("Given array") 
+print(end=" ") 
+print(a) 
+print() 
+print(np.sort(a,axis=0))
+```
 
 ## Output
+<img width="760" height="325" alt="image" src="https://github.com/user-attachments/assets/16c95359-de09-494e-b4cd-691cb633dddd" />
 
 ## Result
+Thus the python program for sorting each column in numpy has been implemented and executed successfully.
