@@ -15,7 +15,18 @@ To write a Python program using **NumPy** that finds the indices where elements 
 ## 🧾 Program
 
 Add code here
-
+```python
+import numpy as np  
+x=eval(input()) 
+y=eval(input()) 
+l1=np.array(x) 
+l2=np.array(y) 
+print(np.where(l1>l2)) 
+print(np.where(l1==l2))
+```
 ## Output
+<img width="798" height="213" alt="image" src="https://github.com/user-attachments/assets/77dfcc00-b467-4d0b-8df6-4df327eef7bd" />
+
 
 ## Result
+Thus the python program for element wise comparison between two numpy array has been implemented and executed successfully.
